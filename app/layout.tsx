@@ -27,7 +27,10 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col">{children}</body>
+      <body className="min-h-full flex flex-col">
+        {children}
+        <script src="https://frontdesk-ai-admin.netlify.app/widget.js" data-bot="801b047b-9526-4344-b5ee-a58282ad20d4" async></script>
+      </body>
     </html>
   );
 }
