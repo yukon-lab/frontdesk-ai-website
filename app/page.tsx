@@ -3,76 +3,76 @@ import { WaitlistForm } from "@/components/WaitlistForm";
 export default function Home() {
   return (
     <main className="bg-[#080b12] text-white min-h-screen">
+
       {/* Nav */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-[#080b12]/80 backdrop-blur-md border-b border-white/5">
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-sm">F</div>
+            <div className="w-8 h-8 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-sm text-white">F</div>
             <span className="font-semibold text-white">Frontdesk AI</span>
           </div>
           <div className="hidden md:flex items-center gap-8 text-sm text-slate-400">
-            <a href="#results" className="hover:text-white transition-colors">Results</a>
             <a href="#how" className="hover:text-white transition-colors">How it works</a>
             <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
+            <a href="#faq" className="hover:text-white transition-colors">FAQ</a>
           </div>
           <a href="#waitlist" className="bg-blue-600 hover:bg-blue-500 text-white text-sm font-medium px-4 py-2 rounded-xl transition-colors">
-            Get early access
+            Join waitlist — free
           </a>
         </div>
       </nav>
 
       {/* Hero */}
-      <section className="pt-32 pb-20 px-6">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <section className="min-h-screen flex items-center px-6 pt-24 pb-8">
+        <div className="max-w-6xl mx-auto w-full grid md:grid-cols-2 gap-16 items-center">
           <div>
-            <div className="inline-flex items-center gap-2 bg-white/5 border border-white/10 rounded-full px-4 py-1.5 text-xs text-slate-400 mb-8">
-              <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
-              Now accepting early access
-            </div>
             <h1 className="text-5xl md:text-6xl font-black leading-[1.05] mb-6">
-              More jobs.<br />Better reviews.<br />
+              The chatbot that<br />
               <span className="bg-gradient-to-r from-blue-400 to-violet-400 bg-clip-text text-transparent">
-                Zero extra staff.
+                actually captures leads.
               </span>
             </h1>
-            <p className="text-lg text-slate-400 leading-relaxed mb-10 max-w-md">
-              Frontdesk AI installs a 24/7 AI receptionist on your website in minutes. It answers questions, captures leads, and books appointments — while you&apos;re on the job or asleep.
+            <p className="text-lg text-slate-400 leading-relaxed mb-4 max-w-md">
+              Most chatbots just answer questions. Frontdesk AI learns your business from your website, then works 24/7 to turn visitors into real leads — with names, numbers, and context — delivered straight to you.
+            </p>
+            <p className="text-sm text-slate-500 mb-6 max-w-md">
+              Built for home service businesses: HVAC, plumbing, roofing, solar, electrical, and more.
             </p>
             <div className="flex flex-wrap gap-3">
-              <a href="#waitlist" className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3 rounded-xl transition-colors">
-                Get early access — free
+              <a href="#waitlist" className="bg-blue-600 hover:bg-blue-500 text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow-lg shadow-blue-600/25">
+                Join waitlist — free
               </a>
               <a href="#how" className="bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium px-6 py-3 rounded-xl transition-colors">
                 See how it works ↓
               </a>
             </div>
             <div className="flex items-center gap-6 mt-10 text-sm text-slate-500">
-              <span>✓ No code needed</span>
-              <span>✓ Live in minutes</span>
+              <span>✓ Learns from your website</span>
+              <span>✓ One script tag</span>
               <span>✓ Cancel anytime</span>
             </div>
           </div>
 
           {/* Mock chat */}
-          <div className="relative">
+          <div className="relative flex justify-center">
             <div className="absolute -top-4 -right-4 bg-emerald-500 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg z-10">
               New lead! 🎉
             </div>
-            <div className="bg-white rounded-2xl shadow-2xl overflow-hidden">
-              <div className="px-4 py-3 flex items-center gap-2.5 bg-blue-600">
-                <div className="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center text-white text-xs font-bold">A</div>
-                <div className="text-white">
-                  <div className="text-sm font-semibold">Acme HVAC</div>
-                  <div className="text-xs opacity-75 flex items-center gap-1">
+            <div className="bg-white rounded-3xl shadow-2xl overflow-hidden w-[380px]">
+              <div className="px-4 py-4 flex items-center gap-3 bg-blue-600">
+                <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white text-sm font-bold border-2 border-white/30">A</div>
+                <div className="text-white flex-1">
+                  <div className="text-sm font-bold">Acme HVAC</div>
+                  <div className="text-xs opacity-85 flex items-center gap-1.5 mt-0.5">
                     <span className="w-1.5 h-1.5 bg-green-400 rounded-full inline-block" />
                     Online · Replies instantly
                   </div>
                 </div>
               </div>
-              <div className="bg-slate-50 px-4 py-4 space-y-3 h-64">
+              <div className="bg-slate-50 px-4 py-4 space-y-3 h-[400px] overflow-hidden">
                 <div className="flex justify-start">
                   <div className="bg-white border border-slate-200 rounded-2xl rounded-bl-sm px-3.5 py-2.5 text-sm text-slate-800 max-w-[80%] shadow-sm">
-                    Hi! I&apos;m here to help with your HVAC needs. Is this a heating or cooling issue?
+                    Hi! I&apos;m here to help with your HVAC needs. What can I do for you today?
                   </div>
                 </div>
                 <div className="flex justify-end">
@@ -82,7 +82,7 @@ export default function Home() {
                 </div>
                 <div className="flex justify-start">
                   <div className="bg-white border border-slate-200 rounded-2xl rounded-bl-sm px-3.5 py-2.5 text-sm text-slate-800 max-w-[80%] shadow-sm">
-                    I&apos;m so sorry — we have same-day emergency slots. Can I get your name and callback number?
+                    I&apos;m so sorry — we have same-day emergency slots available. Can I get your name and a good callback number?
                   </div>
                 </div>
                 <div className="flex justify-end">
@@ -112,41 +112,20 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="py-12 border-y border-white/5 bg-white/[0.02]">
-        <div className="max-w-4xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
-          {[
-            { n: "67%", label: "of calls go unanswered after hours" },
-            { n: "78%", label: "of customers buy from the first responder" },
-            { n: "3×", label: "more leads captured vs. contact forms" },
-            { n: "<2s", label: "average response time, any hour" },
-          ].map((s) => (
-            <div key={s.n}>
-              <div className="text-3xl font-black text-white mb-1">{s.n}</div>
-              <div className="text-xs text-slate-500 leading-snug">{s.label}</div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* Business Impact */}
-      <section id="results" className="py-24 px-6">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16">
-            <h2 className="text-4xl font-black mb-4">Real results for your business</h2>
-            <p className="text-slate-400 text-lg max-w-xl mx-auto">Home service businesses see these changes within the first 30 days.</p>
-          </div>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      {/* Differentiators */}
+      <section className="py-16 px-6 ">
+        <div className="max-w-4xl mx-auto">
+          <p className="text-center text-xs text-slate-600 uppercase tracking-widest mb-10">What makes us different</p>
+          <div className="grid md:grid-cols-3 gap-6">
             {[
-              { icon: "⭐", title: "Google rating climbs", desc: "Happy customers get a follow-up nudge to leave a review. Your rating goes up. New customers find you first." },
-              { icon: "🏆", title: "Look more professional", desc: "A branded AI on your site signals you're established — not a one-truck operation taking calls between jobs." },
-              { icon: "💰", title: "Win after-hours jobs", desc: "While competitors' phones ring to voicemail, your bot captures the lead and books the call. You wake up to new work." },
-              { icon: "📈", title: "Know what's working", desc: "See every conversation, every lead, every question asked. Stop guessing which marketing is bringing people in." },
-            ].map((c) => (
-              <div key={c.title} className="bg-white/[0.03] border border-white/10 rounded-2xl p-6 hover:border-blue-500/30 transition-colors">
-                <div className="text-3xl mb-4">{c.icon}</div>
-                <h3 className="font-bold text-white mb-2">{c.title}</h3>
-                <p className="text-sm text-slate-400 leading-relaxed">{c.desc}</p>
+              { icon: "🧠", title: "Learns your business", desc: "We read your website and build a bot that actually knows your services, service areas, hours, and pricing — not a generic script." },
+              { icon: "📋", title: "Captures real leads", desc: "When someone's ready, it collects their name, number, and what they need — and notifies you instantly. No lead slips through." },
+              { icon: "⚡", title: "One script tag", desc: "Paste one line of code into any website. Works on Wix, Squarespace, WordPress, or custom-built sites. No developer needed." },
+            ].map((d) => (
+              <div key={d.title} className="bg-white/[0.03] border border-white/10 rounded-2xl p-6 hover:border-blue-500/40 hover:-translate-y-0.5 transition-all duration-200">
+                <div className="text-3xl mb-4">{d.icon}</div>
+                <h3 className="font-bold text-white mb-2">{d.title}</h3>
+                <p className="text-sm text-slate-400 leading-relaxed">{d.desc}</p>
               </div>
             ))}
           </div>
@@ -154,7 +133,7 @@ export default function Home() {
       </section>
 
       {/* How it works */}
-      <section id="how" className="py-24 px-6 bg-white/[0.02] border-y border-white/5">
+      <section id="how" className="py-24 px-6">
         <div className="max-w-4xl mx-auto">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-black mb-4">Up and running in minutes</h2>
@@ -162,9 +141,9 @@ export default function Home() {
           </div>
           <div className="grid md:grid-cols-3 gap-8">
             {[
-              { n: "1", title: "We build your bot", desc: "Share your website URL. Our AI reads your site and builds a custom chatbot that knows your services, prices, and hours." },
-              { n: "2", title: "You add one line of code", desc: "Copy a single script tag and paste it into your website. Works with any platform — Wix, Squarespace, WordPress, custom." },
-              { n: "3", title: "Leads come to you", desc: "Your bot answers questions 24/7, captures contact info, and notifies you instantly when a hot lead is ready to book." },
+              { n: "1", title: "Share your website", desc: "Give us your URL. Our AI reads your site and builds a chatbot that knows exactly what your business does and how to talk about it." },
+              { n: "2", title: "Paste one script tag", desc: "Copy a single line of code and drop it into your website. Works on any platform — Wix, Squarespace, WordPress, or custom." },
+              { n: "3", title: "Get leads while you work", desc: "Your bot answers questions and captures contact info 24/7. You get notified the moment a lead comes in, with everything you need to follow up." },
             ].map((s) => (
               <div key={s.n} className="text-center">
                 <div className="w-12 h-12 rounded-2xl bg-blue-600 flex items-center justify-center text-xl font-black mx-auto mb-4">{s.n}</div>
@@ -173,26 +152,37 @@ export default function Home() {
               </div>
             ))}
           </div>
+          <div className="mt-12 bg-blue-600/10 border border-blue-500/20 rounded-2xl px-6 py-4 text-center text-sm text-blue-300">
+            🔜 <strong>Coming soon:</strong> Train your bot from your social media profiles and Google Business page too.
+          </div>
         </div>
       </section>
 
       {/* Pricing */}
       <section id="pricing" className="py-24 px-6">
         <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-16">
+          <div className="text-center mb-4">
             <h2 className="text-4xl font-black mb-4">Simple, flat pricing</h2>
-            <p className="text-slate-400 text-lg">One price. Everything included. Cancel anytime.</p>
+            <p className="text-slate-400 text-lg">No setup fees. No long-term contracts. Cancel anytime.</p>
           </div>
+          <p className="text-center text-sm text-blue-400 mb-12">🎉 Early access members lock in 30% off forever</p>
           <div className="grid md:grid-cols-3 gap-6 items-start">
             {[
-              { name: "Starter", price: "$79", desc: "Perfect for trying it out", features: ["1 chatbot", "500 conversations/mo", "Lead capture & notifications", "Email support"], cta: "Get started", highlight: false },
-              { name: "Pro", price: "$149", desc: "Best for active businesses", features: ["3 chatbots", "Unlimited conversations", "Lead capture & notifications", "Priority support", "Custom branding"], cta: "Get early access", highlight: true },
-              { name: "Agency", price: "$299", desc: "For teams managing clients", features: ["10 chatbots", "Unlimited everything", "White-label ready", "Dedicated onboarding", "Slack support"], cta: "Talk to us", highlight: false },
+              { name: "Starter", price: "$75", oldPrice: null, desc: "For one business", features: ["1 chatbot", "Trained from your website", "Lead capture & instant notifications", "Custom brand color", "Email support"], cta: "Join waitlist free", highlight: false },
+              { name: "Pro", price: "$100", oldPrice: "$125", desc: "Best for active businesses", features: ["3 chatbots", "Everything in Starter", "Custom branding — no Frontdesk AI badge", "Monthly leads & conversation report", "Priority support"], cta: "Join waitlist free", highlight: true },
+              { name: "Done For You", price: "$200", oldPrice: null, desc: "We set everything up for you", features: ["5 chatbots fully configured", "Website redesign included", "We train the bot on your business", "Everything in Pro", "Priority support"], cta: "Contact us", highlight: false },
             ].map((p) => (
-              <div key={p.name} className={`rounded-2xl p-6 border ${p.highlight ? "bg-blue-600 border-blue-500 shadow-2xl shadow-blue-500/20 scale-105" : "bg-white/[0.03] border-white/10"}`}>
+              <div key={p.name} className={`rounded-2xl p-6 border transition-all duration-200 ${p.highlight ? "bg-blue-600 border-blue-500 shadow-2xl shadow-blue-500/20 scale-105" : "bg-white/[0.03] border-white/10 hover:border-white/20 hover:-translate-y-0.5"}`}>
                 <div className="mb-6">
-                  <div className="text-sm font-medium text-slate-300 mb-1">{p.name}</div>
-                  <div className="text-4xl font-black text-white">{p.price}<span className="text-lg font-normal text-slate-400">/mo</span></div>
+                  <div className="flex items-center gap-2 mb-1">
+                    <div className="text-sm font-medium text-slate-300">{p.name}</div>
+                    {p.highlight && <span className="text-xs font-bold bg-white/20 text-white px-2 py-0.5 rounded-full">Most popular</span>}
+                  </div>
+                  <div className="flex items-end gap-2">
+                    <div className="text-4xl font-black text-white">{p.price}<span className="text-lg font-normal text-slate-400">/mo</span></div>
+                    {p.oldPrice && <div className="text-lg text-slate-400 line-through mb-1">{p.oldPrice}</div>}
+                  </div>
+                  {p.oldPrice && <div className="text-xs text-emerald-400 font-medium mt-1">Early access discount — save $25/mo</div>}
                   <div className="text-sm text-slate-400 mt-1">{p.desc}</div>
                 </div>
                 <ul className="space-y-2.5 mb-8">
@@ -211,21 +201,64 @@ export default function Home() {
         </div>
       </section>
 
+      {/* FAQ */}
+      <section id="faq" className="py-24 px-6">
+        <div className="max-w-2xl mx-auto">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-black mb-4">Common questions</h2>
+          </div>
+          <div className="space-y-4">
+            {[
+              { q: "How does it learn my business?", a: "We scan your website — your services, service areas, hours, pricing cues, and FAQs — and use that to train a chatbot that sounds like it actually works for you. No generic scripts." },
+              { q: "What if the AI doesn't know the answer?", a: "It tells the visitor it will pass the question along to the team, then captures their contact info so you can follow up. You never lose the lead." },
+              { q: "What if a customer wants to speak to a human?", a: "The bot recognizes that request, collects their info, and flags it for you. It never frustrates customers or pretends to be something it's not." },
+              { q: "Will it work on my Wix / Squarespace / WordPress site?", a: "Yes. It's a single script tag. If your site can run JavaScript, it works — no plugins, no developer required." },
+              { q: "Is my customers' data safe?", a: "Yes. All data is encrypted in transit and at rest. We never sell or share your data." },
+            ].map((faq) => (
+              <details key={faq.q} className="group bg-white/[0.03] border border-white/10 rounded-2xl p-5 cursor-pointer hover:border-white/20 transition-colors">
+                <summary className="font-semibold text-white list-none flex items-center justify-between gap-4">
+                  {faq.q}
+                  <span className="text-slate-500 group-open:rotate-45 transition-transform duration-200 text-xl flex-shrink-0">+</span>
+                </summary>
+                <p className="text-slate-400 text-sm leading-relaxed mt-4">{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Waitlist */}
-      <section id="waitlist" className="py-24 px-6 bg-white/[0.02] border-t border-white/5">
+      <section id="waitlist" className="py-24 px-6">
         <div className="max-w-lg mx-auto text-center">
           <h2 className="text-4xl font-black mb-4">Get early access</h2>
-          <p className="text-slate-400 text-lg mb-8">
-            Join the waitlist and lock in 30% off for life. We&apos;re onboarding a limited number of businesses first.
-          </p>
+          <p className="text-slate-400 text-lg mb-2">Free to join. Lock in 30% off for life before public launch.</p>
+          <p className="text-sm text-slate-600 mb-8">No credit card required.</p>
           <WaitlistForm />
         </div>
       </section>
 
       {/* Footer */}
-      <footer className="py-8 px-6 border-t border-white/5 text-center text-sm text-slate-600">
-        © {new Date().getFullYear()} Frontdesk AI. All rights reserved.
+      <footer className="py-12 px-6 ">
+        <div className="max-w-6xl mx-auto">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6 mb-8">
+            <div className="flex items-center gap-2.5">
+              <div className="w-7 h-7 rounded-lg bg-blue-600 flex items-center justify-center font-bold text-xs text-white">F</div>
+              <span className="font-semibold text-white">Frontdesk AI</span>
+            </div>
+            <div className="flex flex-wrap justify-center gap-6 text-sm text-slate-500">
+              <a href="#pricing" className="hover:text-white transition-colors">Pricing</a>
+              <a href="#faq" className="hover:text-white transition-colors">FAQ</a>
+              <a href="mailto:hello@frontdeskAI.com" className="hover:text-white transition-colors">Contact</a>
+              <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
+              <a href="/terms" className="hover:text-white transition-colors">Terms of Service</a>
+            </div>
+          </div>
+          <div className="border-t border-white/5 pt-6 text-center text-xs text-slate-600">
+            © {new Date().getFullYear()} Frontdesk AI. All rights reserved.
+          </div>
+        </div>
       </footer>
+
     </main>
   );
 }
